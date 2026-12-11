@@ -417,6 +417,7 @@
   .truck-brand { font-size: 18px; }
   .truck-free { font-size: 10px; letter-spacing: 1px; }
   .truck-foot { font-size: 14px; gap: 8px; }
+  .truck-hint { display: none; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .tile-name { font-size: 14px; }
   .section-title { font-size: 24px; }
