@@ -109,7 +109,13 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </nav>
 
       {/* Studio Status Footer */}
-      <div className="p-3.5">
+      <div className="p-3.5 space-y-2.5">
+        <a
+          href="#"
+          className="flex items-center justify-center gap-2 w-full rounded-2xl bg-[#FFC72C] border-2 border-[#1B1340] px-3 py-2.5 text-[13px] font-bold text-[#1B1340] shadow-[3px_3px_0_#1B1340] hover:-translate-y-px transition-transform"
+        >
+          ← Horn OK Please soundboard
+        </a>
         <div className="rounded-2xl bg-[#FAF8F4] border border-[#18181F]/10 p-3.5 space-y-1.5">
           <div className="flex items-center justify-between text-[11px]">
             <span className="text-[#5A5A68] font-medium">Audio Engine</span>

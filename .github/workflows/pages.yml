@@ -27,6 +27,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Restore soundboard clips
+        uses: actions/cache@v4
+        with:
+          path: public/sounds
+          key: sounds-${{ hashFiles('src/soundboard/manifest.ts') }}
+          restore-keys: sounds-
+      - name: Fetch CC0 sounds (Lots of Sounds)
+        run: node scripts/fetch-sounds.mjs
       - run: npm test
       - run: npm run build
         env:

@@ -60,6 +60,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({
         >
           <Settings className="w-4 h-4" />
         </button>
+        <a href="#" className="text-[12px] font-bold px-3 py-1.5 rounded-full bg-[#FFC72C] border-2 border-[#1B1340] text-[#1B1340]">← Soundboard</a>
       </header>
 
       <nav
